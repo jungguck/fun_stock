@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29 04:02",
+  "updated_at": "2026-12-30 02:18",
   "today": {
-    "date": "2026-12-29",
-    "qqq_price": 678.67,
-    "tqqq_price": 54.01,
-    "vix": 15.43,
-    "ma50": 670.8,
-    "ma200": 687.05,
-    "rsi14": 63.95,
-    "signal": "SELL"
+    "date": "2026-12-30",
+    "qqq_price": NaN,
+    "tqqq_price": NaN,
+    "vix": 15.55,
+    "ma50": NaN,
+    "ma200": NaN,
+    "rsi14": NaN,
+    "signal": "WAIT"
   },
   "history": [
     {
